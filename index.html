@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Papan Belajar Bahasa Daerah — kenali sapaan, ungkapan sopan, dan kosakata sehari-hari dari berbagai wilayah Indonesia secara rapi, interaktif, dan ramah pemula."
+  />
+  <title>Papan Belajar Bahasa Daerah — Arsip & Kosakata Nusantara</title>
+
+  <!-- Google Fonts: Newsreader (Editorial Display/Phrases), Plus Jakarta Sans (Body/UI), IBM Plex Mono (Archive Codes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link><link rel="icon" href="Logoweb.jpeg" type="image/x-icon" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+
+  <!-- Mobile backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Collapsible Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+      <div class="sidebar-top">
+        <button
+          type="button"
+          class="sidebar-brand"
+          id="brandHomeBtn"
+          data-label="Papan Bahasa — Arsip & Belajar Daerah"
+          aria-label="Kembali ke Beranda Papan Bahasa"
+        >
+          <span class="brand-logo" aria-hidden="true">
+            <!-- Geometric archipelago & open-book monogram -->
+            <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M4.5 7.5C4.5 6.395 5.395 5.5 6.5 5.5H12.2C13.194 5.5 14 6.306 14 7.3V22C13.2 21.1 11.95 20.5 10.6 20.5H6.5C5.395 20.5 4.5 19.605 4.5 18.5V7.5Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M23.5 7.5C23.5 6.395 22.605 5.5 21.5 5.5H15.8C14.806 5.5 14 6.306 14 7.3V22C14.8 21.1 16.05 20.5 17.4 20.5H21.5C22.605 20.5 23.5 19.605 23.5 18.5V7.5Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <circle cx="9.25" cy="11.2" r="1.25" fill="currentColor" />
+              <path d="M17.2 11.2H20.2M17.2 14.5H19.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>Papan Bahasa</strong>
+            <small>Arsip &amp; Belajar Daerah</small>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="sidebar-toggle"
+          id="sidebarToggleBtn"
+          aria-expanded="true"
+          aria-controls="sidebar"
+          aria-label="Sembunyikan atau perluas sidebar"
+          data-label="Perluas Sidebar"
+        >
+          <span class="icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M9 4v16" />
+              <path class="toggle-chevron" d="M15 10l-2 2 2 2" />
+            </svg>
+          </span>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Menu aplikasi">
+        <p class="nav-group-title">Menu Utama</p>
+        <ul class="nav-list">
+          <li>
+            <button
+              type="button"
+              class="nav-item is-active"
+              data-view="beranda"
+              data-label="Beranda"
+              aria-current="page"
+            >
+              <span class="nav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10.5L12 3l9 7.5" />
+                  <path d="M5.5 9.5V20h13V9.5" />
+                  <path d="M9.5 20v-5.5h5V20" />
+                </svg>
+              </span>
+              <span class="nav-text">Beranda</span>
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-item"
+              data-view="wilayah"
+              data-label="Pemilih Wilayah & Bahasa"
+            >
+              <span class="nav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-5.6-7-11.2a7 7 0 1 1 14 0C19 15.4 12 21 12 21Z" />
+                  <circle cx="12" cy="9.8" r="2.4" />
+                </svg>
+              </span>
+              <span class="nav-text">Pilih Wilayah</span>
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-item"
+              data-view="kosakata"
+              data-label="Kartu Kosakata"
+            >
+              <span class="nav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="14" height="14" rx="2" />
+                  <path d="M7 9.5h6M7 13h4" />
+                  <path d="M17 8h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2" />
+                </svg>
+              </span>
+              <span class="nav-text">Kartu Kosakata</span>
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-item"
+              data-view="latihan"
+              data-label="Latihan Singkat"
+            >
+              <span class="nav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L20 6" />
+                  <path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9" />
+                </svg>
+              </span>
+              <span class="nav-text">Latihan Singkat</span>
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-item"
+              data-view="catatan"
+              data-label="Catatan Hafalan"
+            >
+              <span class="nav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z" />
+                </svg>
+              </span>
+              <span class="nav-text">Catatan Hafalan</span>
+              <span class="nav-badge" id="sidebarSavedCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button
+          type="button"
+          class="active-region-box"
+          id="sidebarRegionBtn"
+          data-label="Wilayah aktif — klik untuk ubah"
+          aria-label="Lihat atau ubah wilayah aktif"
+        >
+          <span class="region-dot-wrap" aria-hidden="true">
+            <span class="status-dot is-loading" id="sidebarApiDot"></span>
+          </span>
+          <span class="active-region-meta">
+            <small>Wilayah Aktif</small>
+            <strong id="sidebarActiveRegion">Jawa Barat</strong>
+            <span id="sidebarActiveLanguage">Bahasa Sunda</span>
+          </span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Mobile Top Bar -->
+    <header class="mobile-topbar">
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Buka menu navigasi"
+        aria-controls="sidebar"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      <span class="mobile-brand">Papan Bahasa</span>
+      <button type="button" class="mobile-region-pill" id="mobileRegionPill">Sunda</button>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="main-content" id="mainContent" tabindex="-1">
+      <!-- Quiet Editorial Header -->
+      <header class="page-topbar">
+        <div class="page-breadcrumb">
+          <span class="eyebrow-code">ARSIP &amp; PEMBELAJARAN</span>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <span class="crumb-current" id="pageBreadcrumb">Beranda</span>
+        </div>
+        <div class="topbar-actions">
+          <span class="source-pill is-loading" id="globalSourcePill" title="Sumber data wilayah Indonesia">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span id="globalSourceText">Menghubungkan API wilayah…</span>
+          </span>
+          <button type="button" class="btn-chip-outline" id="topbarRegionBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-7-5.6-7-11.2a7 7 0 1 1 14 0C19 15.4 12 21 12 21Z" />
+              <circle cx="12" cy="9.8" r="2.2" />
+            </svg>
+            <span id="topbarActiveLangLabel">Jawa Barat · Sunda</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- ================= VIEW 1: BERANDA (LANDING + BENTO GRID) ================= -->
+      <section class="view is-active" id="view-beranda" aria-labelledby="heroHeading">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <p class="hero-kicker">Katalog Bahasa Daerah Indonesia</p>
+            <h1 id="heroHeading" class="hero-title">
+              Belajar sapaan &amp; kosakata daerah dari seluruh Nusantara dengan tenang.
+            </h1>
+            <p class="hero-lead">
+              Pilih provinsi atau kabupaten/kota untuk melihat bahasa daerah yang digunakan,
+              baca arti beserta konteks kesopanannya, lalu simpan frasa yang sudah kamu hafal
+              langsung di peramban ini.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" class="btn btn-primary" data-goto="wilayah">
+                Mulai Pilih Daerah
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+              <button type="button" class="btn btn-secondary" data-goto="kosakata">
+                Lihat Contoh Frasa
+              </button>
+            </div>
+            <dl class="hero-facts">
+              <div>
+                <dt>Bahasa Kurasi</dt>
+                <dd id="statTotalLanguages">15</dd>
+              </div>
+              <div>
+                <dt>Frasa Harian</dt>
+                <dd id="statTotalPhrases">—</dd>
+              </div>
+              <div>
+                <dt>Sudah Dihafal</dt>
+                <dd id="statMemorizedHero">0</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-archive-plate">
+            <div class="plate-image-wrap">
+              <img
+                id="heroArchiveImg"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Bali-lontar-Sukawati-Kakawin_Bharata_Yuda-34.jpg/640px-Bali-lontar-Sukawati-Kakawin_Bharata_Yuda-34.jpg"
+                alt="Lembar naskah lontar tradisional Bali beraksara Kakawin Bharatayudha"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="plate-fallback" hidden>
+                <span class="plate-mono">ARSIP NUSANTARA</span>
+                <p class="plate-quote">“Bahasa menjaga jejak ramah-tamah tiap daerah.”</p>
+                <span class="plate-sub">Katalog Digital · Bahasa Daerah Indonesia</span>
+              </div>
+            </div>
+            <figcaption id="heroArchiveCaption">
+              Naskah lontar tradisional Nusantara — arsip terbuka Wikimedia Commons.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Light Editorial Bento Grid (4 proportional blocks) -->
+        <div class="bento-grid">
+          <!-- Bento 1: Pilih Daerah & Bahasa (7 cols) -->
+          <article class="bento-card bento-span-7">
+            <div class="card-head">
+              <div>
+                <span class="section-index">01 · PANDUAN MULAI</span>
+                <h2>Pilih Daerah &amp; Bahasa</h2>
+              </div>
+              <button type="button" class="text-link" data-goto="wilayah">
+                Buka pemilih lengkap →
+              </button>
+            </div>
+            <p class="card-desc">
+              Ikuti tiga langkah singkat di bawah, atau klik salah satu daerah populer untuk langsung mencoba:
+            </p>
+            <ol class="step-strip">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Pilih wilayah</strong>
+                  <span>Provinsi hingga kelurahan</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Kenali bahasa</strong>
+                  <span>Profil &amp; etika sapaan</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Mulai belajar</strong>
+                  <span>Kartu frasa &amp; kuis ringan</span>
+                </div>
+              </li>
+            </ol>
+
+            <div class="quick-region-block">
+              <span class="mini-label">Coba cepat daerah populer:</span>
+              <div class="chip-row" id="heroQuickRegions"></div>
+            </div>
+          </article>
+
+          <!-- Bento 2: Progres Tersimpan Lokal (5 cols, Formal Navy Accent) -->
+          <article class="bento-card bento-span-5 bento-navy">
+            <div class="card-head">
+              <div>
+                <span class="section-index">02 · CATATAN LOKAL</span>
+                <h2>Progres Tersimpan Lokal</h2>
+              </div>
+              <span class="storage-tag">localStorage</span>
+            </div>
+            <div class="progress-hero-metric">
+              <span class="big-num" id="bentoMemorizedCount">0</span>
+              <span class="big-unit" id="bentoMemorizedTotal">/ 0 frasa hafal</span>
+            </div>
+            <div class="progress-bar-track" aria-hidden="true">
+              <div class="progress-bar-fill" id="bentoProgressFill" style="width: 0%"></div>
+            </div>
+            <div class="navy-meta-grid">
+              <div>
+                <small>Wilayah aktif</small>
+                <strong id="bentoActiveRegion">Jawa Barat</strong>
+              </div>
+              <div>
+                <small>Skor kuis terbaik</small>
+                <strong id="bentoBestScore">Belum ada</strong>
+              </div>
+            </div>
+            <button type="button" class="btn btn-light-outline" data-goto="catatan">
+              Buka Catatan Hafalan
+            </button>
+          </article>
+
+          <!-- Bento 3: Kartu Frasa Harian (7 cols) -->
+          <article class="bento-card bento-span-7">
+            <div class="card-head">
+              <div>
+                <span class="section-index">03 · KARTU FRASA HARIAN</span>
+                <h2 id="dailyCardTitle">Contoh Ungkapan Hari Ini</h2>
+              </div>
+              <div class="card-head-actions">
+                <button type="button" class="btn-icon-text" id="dailyNextBtn" title="Ganti contoh frasa">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12a9 9 0 1 1-3-6.7L21 8" />
+                    <path d="M21 3v5h-5" />
+                  </svg>
+                  Ganti
+                </button>
+              </div>
+            </div>
+
+            <div class="daily-phrase-stage">
+              <div class="phrase-meta-row">
+                <span class="tag tag-lang" id="dailyLangTag">Bahasa Sunda</span>
+                <span class="tag tag-level" id="dailyLevelTag">Sopan</span>
+                <span class="tag tag-cat" id="dailyCatTag">Sapaan</span>
+              </div>
+              <p class="daily-phrase-text" id="dailyPhraseText">Sampurasun</p>
+              <p class="daily-pronunciation" id="dailyPronunciation">/sam-pu-ra-sun/</p>
+              <p class="daily-meaning" id="dailyMeaning">Salam hormat / permisi (dijawab: Rampes)</p>
+              <div class="daily-example-box">
+                <span class="example-label">Contoh pakai</span>
+                <p id="dailyExample">“Sampurasun, sadayana. Kumaha damang?”</p>
+                <small id="dailyExampleMeaning">Artinya: Salam hormat, semuanya. Apa kabar?</small>
+              </div>
+              <div class="daily-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="dailyMemorizeBtn">
+                  Tandai Hafal
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="dailySpeakBtn">
+                  Dengarkan
+                </button>
+                <button type="button" class="text-link" data-goto="kosakata">
+                  Semua kartu →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bento 4: Kuis Hafalan Singkat (5 cols) -->
+          <article class="bento-card bento-span-5">
+            <div class="card-head">
+              <div>
+                <span class="section-index">04 · UJI INGATAN</span>
+                <h2>Kuis Hafalan Singkat</h2>
+              </div>
+              <button type="button" class="text-link" data-goto="latihan">
+                Mode penuh →
+              </button>
+            </div>
+            <div class="mini-quiz-box" id="miniQuizBox">
+              <p class="mini-quiz-meta" id="miniQuizMeta">Bahasa Sunda · Pilihan Ganda</p>
+              <p class="mini-quiz-question" id="miniQuizQuestion">Apa arti ungkapan berikut?</p>
+              <p class="mini-quiz-term" id="miniQuizTerm">Hatur nuhun</p>
+              <div class="mini-quiz-options" id="miniQuizOptions"></div>
+              <p class="mini-quiz-feedback" id="miniQuizFeedback" aria-live="polite"></p>
+              <button type="button" class="btn btn-secondary btn-sm" id="miniQuizNextBtn">
+                Soal Berikutnya
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Quiet Archival Source Footer -->
+        <footer class="archive-footer">
+          <div>
+            <strong>Transparansi Sumber Data:</strong>
+            Wilayah administratif dimuat langsung dari
+            <a href="https://www.emsifa.com/api-wilayah-indonesia" target="_blank" rel="noopener noreferrer">emsifa/api-wilayah-indonesia v2</a>
+            (cadangan otomatis
+            <a href="https://wilayah.id/" target="_blank" rel="noopener noreferrer">wilayah.id</a>
+            &amp; JSON lokal). Profil bahasa daerah &amp; kosakata dikurasi lokal merujuk pada standar ISO 639-3 dan dokumentasi publik Badan Bahasa.
+          </div>
+          <span class="footer-ver">Versi Editorial 1.0</span>
+        </footer>
+      </section>
+
+      <!-- ================= VIEW 2: PEMILIH WILAYAH & BAHASA ================= -->
+      <section class="view" id="view-wilayah" aria-labelledby="wilayahHeading">
+        <div class="view-header">
+          <div>
+            <p class="view-eyebrow">Eksplorasi Geografis</p>
+            <h1 id="wilayahHeading">Pemilih Wilayah &amp; Bahasa Daerah</h1>
+            <p class="view-subtitle">
+              Telusuri wilayah Indonesia dari Provinsi hingga Kelurahan/Desa untuk melihat profil bahasa daerah dan kosakata yang sesuai.
+            </p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="retryApiBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-3-6.7L21 8" />
+              <path d="M21 3v5h-5" />
+            </svg>
+            Muat Ulang API
+          </button>
+        </div>
+
+        <!-- Honest API Status Diagnostic Banner -->
+        <div class="status-banner is-loading" id="apiStatusBanner" role="status" aria-live="polite">
+          <div class="status-banner-icon" aria-hidden="true">
+            <span class="pill-dot"></span>
+          </div>
+          <div class="status-banner-body">
+            <strong id="apiStatusTitle">Menghubungkan ke API Wilayah Indonesia…</strong>
+            <p id="apiStatusDetail">Mengambil daftar provinsi dari emsifa/api-wilayah-indonesia v2.</p>
+          </div>
+        </div>
+
+        <div class="wilayah-layout">
+          <!-- Left: Cascading Selector Panel -->
+          <div class="panel selector-panel">
+            <h2>Pilih Wilayah Bertingkat</h2>
+            <p class="panel-hint">Pilih minimal Provinsi agar sistem menampilkan bahasa daerah terkait.</p>
+
+            <div class="quick-presets">
+              <span class="mini-label">Pintasan wilayah populer:</span>
+              <div class="chip-row" id="wilayahQuickRegions"></div>
+            </div>
+
+            <div class="select-grid">
+              <div class="field-group">
+                <label for="provinceSelect">
+                  1. Provinsi
+                  <span class="field-code" id="provinceCodeTag">—</span>
+                </label>
+                <select id="provinceSelect" disabled>
+                  <option value="">Memuat provinsi…</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="regencySelect">
+                  2. Kabupaten / Kota
+                  <span class="field-code" id="regencyCodeTag">—</span>
+                </label>
+                <select id="regencySelect" disabled>
+                  <option value="">Pilih provinsi terlebih dahulu</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="districtSelect">
+                  3. Kecamatan <em class="opt-label">(opsional)</em>
+                  <span class="field-code" id="districtCodeTag">—</span>
+                </label>
+                <select id="districtSelect" disabled>
+                  <option value="">Pilih kabupaten/kota terlebih dahulu</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="villageSelect">
+                  4. Kelurahan / Desa <em class="opt-label">(opsional)</em>
+                  <span class="field-code" id="villageCodeTag">—</span>
+                </label>
+                <select id="villageSelect" disabled>
+                  <option value="">Pilih kecamatan terlebih dahulu</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="selection-summary-box" id="selectionSummaryBox">
+              <span class="mini-label">Alamat wilayah terpilih</span>
+              <p id="selectionPathText">Belum ada wilayah dipilih</p>
+            </div>
+          </div>
+
+          <!-- Right: Regional Language Profile Panel -->
+          <div class="panel language-profile-panel">
+            <div class="profile-top">
+              <div>
+                <span class="section-index">PROFIL BAHASA TERKAIT</span>
+                <h2 id="profileLangName">Bahasa Sunda</h2>
+                <p class="profile-meta-line">
+                  <span class="mono-pill" id="profileIsoCode">ISO: sun</span>
+                  <span class="mono-pill" id="profileSourceBadge">Kurasi Lokal JSON</span>
+                </p>
+              </div>
+              <figure class="profile-thumb" id="profileThumbWrap" hidden>
+                <img id="profileThumbImg" src="" alt="" loading="lazy" decoding="async" />
+              </figure>
+            </div>
+
+            <!-- Multiple language switch if province hosts >1 curated language -->
+            <div class="alt-lang-bar" id="altLangBar" hidden>
+              <span class="mini-label">Bahasa yang juga dituturkan di wilayah ini:</span>
+              <div class="chip-row" id="altLangChips"></div>
+            </div>
+
+            <p class="regency-note" id="regencyPriorityNote" hidden></p>
+
+            <dl class="profile-details">
+              <div>
+                <dt>Rumpun Bahasa</dt>
+                <dd id="profileFamily">—</dd>
+              </div>
+              <div>
+                <dt>Aksara</dt>
+                <dd id="profileScript">—</dd>
+              </div>
+              <div>
+                <dt>Wilayah Sebaran</dt>
+                <dd id="profileSpread">—</dd>
+              </div>
+              <div>
+                <dt>Status Daya Hidup</dt>
+                <dd id="profileVitality">—</dd>
+              </div>
+            </dl>
+
+            <div class="etiquette-box">
+              <strong>Catatan Kesopanan &amp; Sapaan</strong>
+              <p id="profileRegisterNote">—</p>
+              <p class="etiquette-tip" id="profileGreetingTip">—</p>
+            </div>
+
+            <div class="profile-preview-phrases">
+              <div class="card-head compact">
+                <h3>Pratinjau Kosakata</h3>
+                <button type="button" class="text-link" data-goto="kosakata">Buka semua kartu →</button>
+              </div>
+              <ul class="preview-phrase-list" id="profilePreviewList"></ul>
+            </div>
+
+            <div class="profile-cta-row">
+              <button type="button" class="btn btn-primary" data-goto="kosakata">
+                Pelajari di Kartu Kosakata
+              </button>
+              <button type="button" class="btn btn-secondary" data-goto="latihan">
+                Latihan Bahasa Ini
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 3: KARTU KOSAKATA ================= -->
+      <section class="view" id="view-kosakata" aria-labelledby="kosakataHeading">
+        <div class="view-header">
+          <div>
+            <p class="view-eyebrow">Papan Belajar</p>
+            <h1 id="kosakataHeading">Kartu Kosakata Daerah</h1>
+            <p class="view-subtitle">
+              Saring berdasarkan bahasa, tingkat kesopanan, atau kategori. Tandai frasa yang sudah dikuasai untuk menyimpan progres belajarmu.
+            </p>
+          </div>
+          <div class="vocab-header-select">
+            <label for="vocabLanguageSelect" class="sr-only">Pilih Bahasa Daerah</label>
+            <select id="vocabLanguageSelect"></select>
+          </div>
+        </div>
+
+        <div class="toolbar-panel">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.6-3.6" />
+            </svg>
+            <input
+              type="search"
+              id="vocabSearchInput"
+              placeholder="Cari frasa daerah, arti Indonesia, atau contoh kalimat…"
+              aria-label="Cari kosakata"
+            />
+          </div>
+
+          <div class="filter-group">
+            <select id="vocabLevelFilter" aria-label="Saring tingkat kesopanan">
+              <option value="all">Semua Tingkat</option>
+              <option value="Sopan">Sopan / Halus</option>
+              <option value="Netral">Netral</option>
+              <option value="Akrab">Akrab</option>
+            </select>
+
+            <select id="vocabCategoryFilter" aria-label="Saring kategori">
+              <option value="all">Semua Kategori</option>
+            </select>
+
+            <select id="vocabStatusFilter" aria-label="Saring status hafalan">
+              <option value="all">Semua Status</option>
+              <option value="unmemorized">Belum Hafal</option>
+              <option value="memorized">Sudah Hafal</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="vocab-meta-bar">
+          <p id="vocabResultSummary">Menampilkan 0 kartu kosakata</p>
+          <p class="vocab-tip-inline" id="vocabActiveTip"></p>
+        </div>
+
+        <div class="vocab-grid" id="vocabGrid"></div>
+
+        <div class="empty-state" id="vocabEmptyState" hidden>
+          <h3>Tidak ada kartu yang cocok</h3>
+          <p>Coba ubah kata kunci pencarian atau longgarkan filter tingkat kesopanan dan kategori.</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="resetVocabFiltersBtn">Reset Filter</button>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 4: LATIHAN SINGKAT ================= -->
+      <section class="view" id="view-latihan" aria-labelledby="latihanHeading">
+        <div class="view-header">
+          <div>
+            <p class="view-eyebrow">Evaluasi Ringan</p>
+            <h1 id="latihanHeading">Latihan Hafalan Singkat</h1>
+            <p class="view-subtitle">
+              Uji ingatanmu secara santai dengan soal pilihan ganda. Pilih fokus pada bahasa wilayah aktif atau campuran lintas daerah.
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-setup-panel panel" id="quizSetupPanel">
+          <div class="quiz-setup-grid">
+            <div class="field-group">
+              <label for="quizScopeSelect">Cakupan Bahasa</label>
+              <select id="quizScopeSelect">
+                <option value="active">Bahasa Aktif Saat Ini</option>
+                <option value="all">Campuran Lintas Daerah</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="quizCountSelect">Jumlah Soal</label>
+              <select id="quizCountSelect">
+                <option value="5">5 Soal Ringkas</option>
+                <option value="8">8 Soal Standar</option>
+              </select>
+            </div>
+            <div class="field-group field-align-end">
+              <button type="button" class="btn btn-primary" id="startQuizBtn">Mulai Latihan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-stage panel" id="quizStage" hidden>
+          <div class="quiz-stage-top">
+            <span class="mono-pill" id="quizProgressLabel">Soal 1 dari 5</span>
+            <span class="quiz-score-live" id="quizScoreLive">Skor: 0</span>
+          </div>
+          <div class="progress-bar-track subtle" aria-hidden="true">
+            <div class="progress-bar-fill blue" id="quizProgressBar" style="width: 20%"></div>
+          </div>
+
+          <div class="quiz-body">
+            <div class="phrase-meta-row">
+              <span class="tag tag-lang" id="quizLangTag">Bahasa Sunda</span>
+              <span class="tag tag-level" id="quizLevelTag">Sopan</span>
+            </div>
+            <p class="quiz-prompt" id="quizPrompt">Apa arti ungkapan ini dalam Bahasa Indonesia?</p>
+            <p class="quiz-term" id="quizTerm">—</p>
+            <p class="quiz-pron" id="quizPron">/—/</p>
+
+            <div class="quiz-options" id="quizOptions"></div>
+
+            <div class="quiz-explanation" id="quizExplanation" hidden aria-live="polite">
+              <strong id="quizFeedbackTitle">Tepat!</strong>
+              <p id="quizFeedbackDetail"></p>
+            </div>
+
+            <div class="quiz-footer-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="quitQuizBtn">Ganti Pengaturan</button>
+              <button type="button" class="btn btn-primary btn-sm" id="nextQuizBtn" disabled>Lanjut Soal →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-summary panel" id="quizSummary" hidden>
+          <span class="section-index">HASIL LATIHAN</span>
+          <h2 id="quizSummaryHeading">Latihan Selesai</h2>
+          <p class="summary-score-big" id="quizSummaryScore">4 / 5</p>
+          <p class="summary-remark" id="quizSummaryRemark">Hasil yang bagus! Teruskan membaca kartu kosakata harian.</p>
+          <div class="profile-cta-row centered">
+            <button type="button" class="btn btn-primary" id="retryQuizBtn">Ulangi Latihan</button>
+            <button type="button" class="btn btn-secondary" data-goto="kosakata">Kembali ke Kartu Kosakata</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 5: CATATAN HAFALAN ================= -->
+      <section class="view" id="view-catatan" aria-labelledby="catatanHeading">
+        <div class="view-header">
+          <div>
+            <p class="view-eyebrow">Penyimpanan Lokal</p>
+            <h1 id="catatanHeading">Catatan &amp; Progres Hafalan</h1>
+            <p class="view-subtitle">
+              Seluruh daftar frasa hafal dan catatan pribadimu tersimpan di peramban (<code>localStorage</code>) tanpa perlu akun.
+            </p>
+          </div>
+          <div class="header-btn-group">
+            <button type="button" class="btn btn-secondary btn-sm" id="exportNotesBtn">Ekspor JSON</button>
+            <button type="button" class="btn btn-danger-outline btn-sm" id="resetProgressTriggerBtn">Reset Progres</button>
+          </div>
+        </div>
+
+        <div class="confirm-bar" id="resetConfirmBar" hidden>
+          <span>Yakin ingin menghapus semua tanda hafal, skor kuis, dan catatan pribadi di peramban ini?</span>
+          <div class="confirm-actions">
+            <button type="button" class="btn btn-danger btn-sm" id="confirmResetBtn">Ya, Hapus</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="cancelResetBtn">Batal</button>
+          </div>
+        </div>
+
+        <div class="notes-layout">
+          <!-- Saved Phrases Column -->
+          <div class="panel">
+            <div class="card-head">
+              <div>
+                <span class="section-index">FRASA YANG DIKUASAI</span>
+                <h2>Daftar Hafalan (<span id="notesMemorizedCount">0</span>)</h2>
+              </div>
+              <span class="mono-pill" id="notesBestScorePill">Skor terbaik: —</span>
+            </div>
+
+            <div class="lang-progress-list" id="langProgressList"></div>
+
+            <div class="saved-phrase-list" id="savedPhraseList"></div>
+            <div class="empty-state compact" id="savedEmptyState">
+              <p>Belum ada frasa yang ditandai hafal. Mulai dari <strong>Kartu Kosakata</strong> atau tombol <em>Tandai Hafal</em> di Beranda.</p>
+              <button type="button" class="btn btn-secondary btn-sm" data-goto="kosakata">Buka Kartu Kosakata</button>
+            </div>
+          </div>
+
+          <!-- Personal Custom Notes Column -->
+          <div class="panel">
+            <span class="section-index">CATATAN PRIBADI WARGA</span>
+            <h2>Tambah Ungkapan Sendiri</h2>
+            <p class="panel-hint">Simpan kata baru yang kamu dengar dari keluarga, tetangga, atau perjalanan ke daerah lain.</p>
+
+            <form class="note-form" id="customNoteForm" novalidate>
+              <div class="field-group">
+                <label for="notePhraseInput">Frasa / Kata Daerah</label>
+                <input type="text" id="notePhraseInput" placeholder="Contoh: Kumaha cageur?" required />
+              </div>
+              <div class="field-group">
+                <label for="noteMeaningInput">Arti Bahasa Indonesia</label>
+                <input type="text" id="noteMeaningInput" placeholder="Contoh: Apa kabar / sehat?" required />
+              </div>
+              <div class="field-row-2">
+                <div class="field-group">
+                  <label for="noteRegionInput">Bahasa / Daerah</label>
+                  <input type="text" id="noteRegionInput" placeholder="Contoh: Sunda / Bandung" />
+                </div>
+                <div class="field-group">
+                  <label for="noteLevelInput">Konteks</label>
+                  <select id="noteLevelInput">
+                    <option value="Sopan">Sopan</option>
+                    <option value="Netral">Netral</option>
+                    <option value="Akrab">Akrab</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-sm">Simpan ke Catatan</button>
+            </form>
+
+            <div class="custom-notes-list" id="customNotesList"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Non-blocking toast feedback -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

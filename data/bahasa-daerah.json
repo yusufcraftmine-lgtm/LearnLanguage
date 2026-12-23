@@ -1,0 +1,1201 @@
+{
+  "metadata": {
+    "title": "Katalog Bahasa & Kosakata Daerah Nusantara",
+    "version": "1.0.0",
+    "sourceNote": "Data profil kebahasaan dan kosakata dasar dikurasi secara lokal dengan merujuk pada standar kode bahasa ISO 639-3 serta dokumentasi publik Badan Pengembangan dan Pembinaan Bahasa (Peta Bahasa tidak menyediakan REST API publik terbuka).",
+    "references": [
+      {
+        "label": "Peta Bahasa Kemendikdasmen",
+        "url": "https://petabahasa.kemdikbud.go.id/"
+      },
+      {
+        "label": "API Wilayah Indonesia v2 (emsifa)",
+        "url": "https://www.emsifa.com/api-wilayah-indonesia"
+      },
+      {
+        "label": "Wilayah.id (Alternatif JSON)",
+        "url": "https://wilayah.id/"
+      },
+      {
+        "label": "Referensi Kode Bahasa ISO (umpirsky)",
+        "url": "https://github.com/umpirsky/language-list"
+      }
+    ]
+  },
+  "languages": [
+    {
+      "id": "sunda",
+      "name": "Bahasa Sunda",
+      "iso": "sun",
+      "family": "Austronesia (Malayo-Polinesia)",
+      "regionSummary": "Jawa Barat, sebagian besar Banten, dan wilayah perbatasan Jawa Tengah bagian barat.",
+      "script": "Aksara Sunda & Latin",
+      "vitality": "Aman (penutur luas)",
+      "registerNote": "Memiliki tingkat tutur (undak-usuk basa): Loma (akrab/sebaya) dan Lemes (hormat/sopan kepada orang yang lebih tua atau belum dikenal).",
+      "greetingTip": "Gunakan kata 'Punten' saat menyapa, lewat di depan orang, atau memulai pertanyaan.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Bali-lontar-Sukawati-Kakawin_Bharata_Yuda-34.jpg/640px-Bali-lontar-Sukawati-Kakawin_Bharata_Yuda-34.jpg",
+      "imageAlt": "Contoh naskah tradisional lontar Nusantara sebagai arsip dokumentasi tulis daerah",
+      "imageCaption": "Arsip naskah tradisional (Wikimedia Commons)",
+      "phrases": [
+        {
+          "id": "sun-1",
+          "phrase": "Sampurasun",
+          "pronunciation": "sam-pu-ra-sun",
+          "meaning": "Salam hormat / permisi (dijawab: Rampes)",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Sampurasun, sadayana. Kumaha damang?",
+          "exampleMeaning": "Salam hormat, semuanya. Apa kabar?"
+        },
+        {
+          "id": "sun-2",
+          "phrase": "Hatur nuhun",
+          "pronunciation": "ha-tur nu-hun",
+          "meaning": "Terima kasih (sangat sopan)",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Hatur nuhun pisan kana bantosanana.",
+          "exampleMeaning": "Terima kasih banyak atas bantuannya."
+        },
+        {
+          "id": "sun-3",
+          "phrase": "Punten",
+          "pronunciation": "pun-ten",
+          "meaning": "Permisi / mohon maaf sebentar",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Punten, abdi badé naros jalan ka stasiun.",
+          "exampleMeaning": "Permisi, saya mau bertanya jalan ke stasiun."
+        },
+        {
+          "id": "sun-4",
+          "phrase": "Kumaha damang?",
+          "pronunciation": "ku-ma-ha da-mang",
+          "meaning": "Apa kabar? (halus)",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Kumaha damang, Bu? Alhamdulillah pangésto.",
+          "exampleMeaning": "Apa kabar, Bu? Alhamdulillah baik."
+        },
+        {
+          "id": "sun-5",
+          "phrase": "Mangga",
+          "pronunciation": "mang-ga",
+          "meaning": "Silakan",
+          "level": "Netral",
+          "category": "Percakapan Harian",
+          "example": "Mangga calik, rék ngaleueut naon?",
+          "exampleMeaning": "Silakan duduk, mau minum apa?"
+        },
+        {
+          "id": "sun-6",
+          "phrase": "Sabaraha hargana?",
+          "pronunciation": "sa-ba-ra-ha har-ga-na",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Punten, upami buku ieu sabaraha hargana?",
+          "exampleMeaning": "Permisi, kalau buku ini berapa harganya?"
+        },
+        {
+          "id": "sun-7",
+          "phrase": "Wilujeng énjing",
+          "pronunciation": "wi-lu-jeng en-jing",
+          "meaning": "Selamat pagi",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Wilujeng énjing, wilujeng ngamimitian dinten.",
+          "exampleMeaning": "Selamat pagi, selamat memulai hari."
+        }
+      ]
+    },
+    {
+      "id": "jawa",
+      "name": "Bahasa Jawa",
+      "iso": "jav",
+      "family": "Austronesia (Malayo-Polinesia)",
+      "regionSummary": "Jawa Tengah, DI Yogyakarta, sebagian besar Jawa Timur, serta komunitas perantau di berbagai provinsi.",
+      "script": "Aksara Jawa (Hanacaraka) & Latin",
+      "vitality": "Aman (penutur terbanyak)",
+      "registerNote": "Dikenal memiliki ragam Ngoko (akrab), Krama Madya (sopan sehari-hari), dan Krama Inggil (hormat resmi).",
+      "greetingTip": "Untuk percakapan pertama dengan warga baru atau yang lebih tua, utamakan ragam Krama seperti 'Matur nuwun' dan 'Nyuwun sewu'.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Borobudur_temple_from_above.jpg/640px-Borobudur_temple_from_above.jpg",
+      "imageAlt": "Pemandangan Candi Borobudur di Jawa Tengah dari ketinggian",
+      "imageCaption": "Candi Borobudur, Jawa Tengah (Wikimedia Commons)",
+      "phrases": [
+        {
+          "id": "jav-1",
+          "phrase": "Sugeng enjang",
+          "pronunciation": "su-geng en-jang",
+          "meaning": "Selamat pagi (halus/krama)",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Sugeng enjang, Pak. Badhe tindak pundi?",
+          "exampleMeaning": "Selamat pagi, Pak. Hendak pergi ke mana?"
+        },
+        {
+          "id": "jav-2",
+          "phrase": "Matur nuwun",
+          "pronunciation": "ma-tur nu-wun",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Matur nuwun sanget, sampun dipun rewangi.",
+          "exampleMeaning": "Terima kasih banyak, sudah dibantu."
+        },
+        {
+          "id": "jav-3",
+          "phrase": "Nyuwun sewu",
+          "pronunciation": "nyu-wun se-wu",
+          "meaning": "Permisi / mohon maaf sebelumnya",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Nyuwun sewu, badhe nyuwun pirsa alamat punika.",
+          "exampleMeaning": "Permisi, saya hendak menanyakan alamat ini."
+        },
+        {
+          "id": "jav-4",
+          "phrase": "Pripun kabaripun?",
+          "pronunciation": "pri-pun ka-ba-ri-pun",
+          "meaning": "Bagaimana kabarnya?",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Sampun dangu mboten pinanggih, pripun kabaripun?",
+          "exampleMeaning": "Sudah lama tidak berjumpa, bagaimana kabarnya?"
+        },
+        {
+          "id": "jav-5",
+          "phrase": "Mangga",
+          "pronunciation": "mang-ga (ong-go)",
+          "meaning": "Silakan / mari",
+          "level": "Netral",
+          "category": "Percakapan Harian",
+          "example": "Mangga pinarak rumiyin, ngunjuk teh anget.",
+          "exampleMeaning": "Silakan singgah dulu, minum teh hangat."
+        },
+        {
+          "id": "jav-6",
+          "phrase": "Pintên reginipun?",
+          "pronunciation": "pin-ten re-gi-ni-pun",
+          "meaning": "Berapa harganya? (krama)",
+          "level": "Sopan",
+          "category": "Pertanyaan Umum",
+          "example": "Nyuwun sewu, batik punika pinten reginipun?",
+          "exampleMeaning": "Permisi, batik ini berapa harganya?"
+        },
+        {
+          "id": "jav-7",
+          "phrase": "Piye kabare?",
+          "pronunciation": "pi-ye ka-ba-re",
+          "meaning": "Apa kabar? (akrab/ngoko)",
+          "level": "Akrab",
+          "category": "Sapaan",
+          "example": "Halo rek, piye kabare dina iki?",
+          "exampleMeaning": "Halo teman-teman, bagaimana kabarnya hari ini?"
+        }
+      ]
+    },
+    {
+      "id": "bali",
+      "name": "Bahasa Bali",
+      "iso": "ban",
+      "family": "Austronesia (Malayo-Polinesia)",
+      "regionSummary": "Provinsi Bali serta sebagian komunitas di Lombok bagian barat dan Banyuwangi.",
+      "script": "Aksara Bali & Latin",
+      "vitality": "Aman",
+      "registerNote": "Mengenal tingkatan bahasa Alus (formal/hormat), Madya (netral), dan Andap/Kasar (akrab/sebaya).",
+      "greetingTip": "Ucapkan 'Om Swastyastu' untuk salam formal dan 'Suksma' untuk berterima kasih dengan ramah.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Bali-lontar-Sukawati-Kakawin_Bharata_Yuda-34.jpg/640px-Bali-lontar-Sukawati-Kakawin_Bharata_Yuda-34.jpg",
+      "imageAlt": "Daun lontar Bali beraksara tradisional Kakawin Bharatayudha",
+      "imageCaption": "Lontar Bali, Sukawati (Wikimedia Commons)",
+      "phrases": [
+        {
+          "id": "ban-1",
+          "phrase": "Om Swastyastu",
+          "pronunciation": "om swas-tyas-tu",
+          "meaning": "Semoga dalam keadaan selamat (salam hormat)",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Om Swastyastu, rahajeng rawuh ring Bali.",
+          "exampleMeaning": "Salam sejahtera, selamat datang di Bali."
+        },
+        {
+          "id": "ban-2",
+          "phrase": "Suksma",
+          "pronunciation": "suks-ma",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Suksma banget antuk pitulungé.",
+          "exampleMeaning": "Terima kasih banyak atas bantuannya."
+        },
+        {
+          "id": "ban-3",
+          "phrase": "Rahajeng semeng",
+          "pronunciation": "ra-ha-jeng se-meng",
+          "meaning": "Selamat pagi",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Rahajeng semeng, sampun ngajeng?",
+          "exampleMeaning": "Selamat pagi, sudah makan?"
+        },
+        {
+          "id": "ban-4",
+          "phrase": "Ampura",
+          "pronunciation": "am-pu-ra",
+          "meaning": "Maaf / permisi",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Ampura, tiang durung uning margi punika.",
+          "exampleMeaning": "Maaf, saya belum tahu jalan tersebut."
+        },
+        {
+          "id": "ban-5",
+          "phrase": "Punapi gatra?",
+          "pronunciation": "pu-na-pi gat-ra",
+          "meaning": "Apa kabar?",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Bli, punapi gatra? Dumogi becik-becik manten.",
+          "exampleMeaning": "Kak, apa kabar? Semoga baik-baik saja."
+        },
+        {
+          "id": "ban-6",
+          "phrase": "Kuda ajiné?",
+          "pronunciation": "ku-da a-ji-ne",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Jero, puniki kuda ajiné?",
+          "exampleMeaning": "Permisi, ini berapa harganya?"
+        }
+      ]
+    },
+    {
+      "id": "betawi",
+      "name": "Bahasa Betawi",
+      "iso": "bew",
+      "family": "Kreol Melayu",
+      "regionSummary": "DKI Jakarta serta kawasan penyangga Depok, Bekasi, dan Tangerang.",
+      "script": "Latin",
+      "vitality": "Terjaga (aktif di komunitas & budaya populer)",
+      "registerNote": "Cenderung luwes dan akrab; banyak memakai akhiran '-e' pada kata vokal 'a' dan sapaan seperti Abang, Mpok, Ncang, dan Ncing.",
+      "greetingTip": "Gunakan sapaan 'Bang' atau 'Mpok' untuk berbicara sopan dan hangat kepada warga lokal.",
+      "phrases": [
+        {
+          "id": "bew-1",
+          "phrase": "Apé kabarnye?",
+          "pronunciation": "a-pe ka-bar-nye",
+          "meaning": "Apa kabarnya?",
+          "level": "Akrab",
+          "category": "Sapaan",
+          "example": "Udah lame kaga ketemu, apé kabarnye Bang?",
+          "exampleMeaning": "Sudah lama tidak bertemu, apa kabarnya Bang?"
+        },
+        {
+          "id": "bew-2",
+          "phrase": "Makasih ye",
+          "pronunciation": "ma-ka-sih ye",
+          "meaning": "Terima kasih ya",
+          "level": "Netral",
+          "category": "Terima Kasih & Maaf",
+          "example": "Makasih ye Mpok, udah dibantuin nunjukin jalan.",
+          "exampleMeaning": "Terima kasih ya Mpok, sudah dibantu menunjukkan jalan."
+        },
+        {
+          "id": "bew-3",
+          "phrase": "Permisi ye",
+          "pronunciation": "per-mi-si ye",
+          "meaning": "Permisi ya / numpang lewat",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Permisi ye Ncang, saye numpang lewat sebentar.",
+          "exampleMeaning": "Permisi ya paman, saya numpang lewat sebentar."
+        },
+        {
+          "id": "bew-4",
+          "phrase": "Aye mau nanye",
+          "pronunciation": "a-ye ma-u na-nye",
+          "meaning": "Saya mau bertanya",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Bang, aye mau nanye, halte deket sini di mane?",
+          "exampleMeaning": "Bang, saya mau bertanya, halte dekat sini di mana?"
+        },
+        {
+          "id": "bew-5",
+          "phrase": "Berapéan nih?",
+          "pronunciation": "be-ra-pe-an nih",
+          "meaning": "Berapa harganya ini?",
+          "level": "Akrab",
+          "category": "Pertanyaan Umum",
+          "example": "Mpok, kerak telornye berapéan nih seporsi?",
+          "exampleMeaning": "Mpok, kerak telornya berapa satu porsi?"
+        },
+        {
+          "id": "bew-6",
+          "phrase": "Ati-ati di jalan",
+          "pronunciation": "a-ti a-ti di ja-lan",
+          "meaning": "Hati-hati di jalan",
+          "level": "Netral",
+          "category": "Percakapan Harian",
+          "example": "Udeh sore nih, ati-ati di jalan ye.",
+          "exampleMeaning": "Sudah sore nih, hati-hati di jalan ya."
+        }
+      ]
+    },
+    {
+      "id": "minangkabau",
+      "name": "Bahasa Minangkabau",
+      "iso": "min",
+      "family": "Austronesia (Malayik)",
+      "regionSummary": "Sumatera Barat serta daerah perbatasan Riau, Jambi, dan Bengkulu.",
+      "script": "Latin & Arab-Melayu (historis)",
+      "vitality": "Aman",
+      "registerNote": "Dikenal dengan tradisi kato nan ampek: gaya tutur halus, ramah, dan penuh pepatah serta penghormatan terhadap lawan bicara.",
+      "greetingTip": "Panggilan 'Uda' (kakak laki-laki) dan 'Uni' (kakak perempuan) membuat percakapan terasa sopan.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/640px-Rumah_Gadang.jpg",
+      "imageAlt": "Arsitektur tradisional Rumah Gadang beratap gonjong di Sumatera Barat",
+      "imageCaption": "Rumah Gadang, Sumatera Barat (Wikimedia Commons)",
+      "phrases": [
+        {
+          "id": "min-1",
+          "phrase": "Apo kaba?",
+          "pronunciation": "a-po ka-ba",
+          "meaning": "Apa kabar?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Apo kaba, Da? Lai sehat-sehat sajo?",
+          "exampleMeaning": "Apa kabar, Kak? Sehat-sehat saja kan?"
+        },
+        {
+          "id": "min-2",
+          "phrase": "Tarimo kasih",
+          "pronunciation": "ta-ri-mo ka-sih",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tarimo kasih banyak ateh jamuannyo, Uni.",
+          "exampleMeaning": "Terima kasih banyak atas jamuannya, Kak."
+        },
+        {
+          "id": "min-3",
+          "phrase": "Mohon maaf",
+          "pronunciation": "mo-hon ma-af",
+          "meaning": "Mohon maaf / permisi",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Mohon maaf, ambo batanyo sabanta.",
+          "exampleMeaning": "Mohon maaf, saya bertanya sebentar."
+        },
+        {
+          "id": "min-4",
+          "phrase": "Silakan duduak",
+          "pronunciation": "si-la-kan du-duak",
+          "meaning": "Silakan duduk",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Masuaklah ka dalam, silakan duduak dulu.",
+          "exampleMeaning": "Masuklah ke dalam, silakan duduk dulu."
+        },
+        {
+          "id": "min-5",
+          "phrase": "Bara haragonyo?",
+          "pronunciation": "ba-ra ha-ra-go-nyo",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Da, songket iko bara haragonyo?",
+          "exampleMeaning": "Kak, songket ini berapa harganya?"
+        },
+        {
+          "id": "min-6",
+          "phrase": "Lai lamak?",
+          "pronunciation": "lai la-mak",
+          "meaning": "Apakah enak?",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Cubo rasoi rendangko, lai lamak?",
+          "exampleMeaning": "Coba cicipi rendang ini, apakah enak?"
+        }
+      ]
+    },
+    {
+      "id": "batak-toba",
+      "name": "Bahasa Batak Toba",
+      "iso": "bbc",
+      "family": "Austronesia (Sumatera Barat Laut)",
+      "regionSummary": "Kawasan Danau Toba, Tapanuli, serta banyak digunakan di Sumatera Utara dan komunitas perantau.",
+      "script": "Aksara Batak (Surat Batak) & Latin",
+      "vitality": "Aman",
+      "registerNote": "Salam 'Horas' dipakai secara luas dalam sapaan pagi, perpisahan, maupun ungkapan harapan baik.",
+      "greetingTip": "Sapa dengan hangat menggunakan 'Horas!' disertai senyum ramah saat bertemu warga.",
+      "phrases": [
+        {
+          "id": "bbc-1",
+          "phrase": "Horas!",
+          "pronunciation": "ho-ras",
+          "meaning": "Salam sejahtera / semoga selamat & sehat",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Horas! Selamat ro tu huta nami.",
+          "exampleMeaning": "Horas! Selamat datang di kampung kami."
+        },
+        {
+          "id": "bbc-2",
+          "phrase": "Mauliate",
+          "pronunciation": "ma-u-li-a-te",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Mauliate godang di sude pangurupionmuna.",
+          "exampleMeaning": "Terima kasih banyak atas segala bantuan Anda."
+        },
+        {
+          "id": "bbc-3",
+          "phrase": "Boha kabar?",
+          "pronunciation": "bo-ha ka-bar",
+          "meaning": "Apa kabar?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Horas, lae! Boha kabar sadari on?",
+          "exampleMeaning": "Horas, kawan! Apa kabar hari ini?"
+        },
+        {
+          "id": "bbc-4",
+          "phrase": "Santabi",
+          "pronunciation": "san-ta-bi",
+          "meaning": "Permisi / mohon maaf dengan hormat",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Santabi, naeng manungkun dalan ahu.",
+          "exampleMeaning": "Permisi, saya hendak bertanya jalan."
+        },
+        {
+          "id": "bbc-5",
+          "phrase": "Sadia argana?",
+          "pronunciation": "sa-di-a ar-ga-na",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Inang, ulos on sadia argana?",
+          "exampleMeaning": "Bu, ulos ini berapa harganya?"
+        },
+        {
+          "id": "bbc-6",
+          "phrase": "Beta mangan",
+          "pronunciation": "be-ta ma-ngan",
+          "meaning": "Mari makan bersama",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Nunga masak indahan, beta mangan.",
+          "exampleMeaning": "Nasi sudah matang, mari makan."
+        }
+      ]
+    },
+    {
+      "id": "aceh",
+      "name": "Bahasa Aceh",
+      "iso": "ace",
+      "family": "Austronesia (Chamik)",
+      "regionSummary": "Pesisir utara, timur, dan barat Provinsi Aceh.",
+      "script": "Latin & Jawoe (Arab-Melayu)",
+      "vitality": "Aman",
+      "registerNote": "Umumnya dipadukan dengan salam islami dalam kehidupan sehari-hari. Menggunakan sapaan Bang, Cut, atau Abang/Kak.",
+      "greetingTip": "Mulai dengan 'Assalamu'alaikum' lalu lanjutkan 'Pue haba?' untuk suasana akrab dan sopan.",
+      "phrases": [
+        {
+          "id": "ace-1",
+          "phrase": "Pue haba?",
+          "pronunciation": "pu-e ha-ba",
+          "meaning": "Apa kabar?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Pue haba, Bang? Peu get-get mantong?",
+          "exampleMeaning": "Apa kabar, Bang? Baik-baik saja?"
+        },
+        {
+          "id": "ace-2",
+          "phrase": "Teurimong geunaseh",
+          "pronunciation": "teu-ri-mong geu-na-seh",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Teurimong geunaseh that ateuh bantuan droeneuh.",
+          "exampleMeaning": "Terima kasih banyak atas bantuan Anda."
+        },
+        {
+          "id": "ace-3",
+          "phrase": "Meuah",
+          "pronunciation": "meu-ah",
+          "meaning": "Maaf / permisi",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Meuah, ulon neuk tanyong jalan.",
+          "exampleMeaning": "Maaf/permisi, saya mau bertanya jalan."
+        },
+        {
+          "id": "ace-4",
+          "phrase": "Soe nan droeneuh?",
+          "pronunciation": "soe nan droe-neuh",
+          "meaning": "Siapa nama Anda?",
+          "level": "Sopan",
+          "category": "Pertanyaan Umum",
+          "example": "Meu'ah, soe nan droeneuh?",
+          "exampleMeaning": "Permisi, siapa nama Anda?"
+        },
+        {
+          "id": "ace-5",
+          "phrase": "Padum yum nyan?",
+          "pronunciation": "pa-dum yum nyan",
+          "meaning": "Berapa harganya itu?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Bang, kupi nyoe padum yum nyan?",
+          "exampleMeaning": "Bang, kopi ini berapa harganya?"
+        },
+        {
+          "id": "ace-6",
+          "phrase": "Neujak duek",
+          "pronunciation": "neu-jak duek",
+          "meaning": "Silakan duduk",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Tamong keunoe, neujak duek dilee.",
+          "exampleMeaning": "Masuk ke sini, silakan duduk dulu."
+        }
+      ]
+    },
+    {
+      "id": "madura",
+      "name": "Bahasa Madura",
+      "iso": "mad",
+      "family": "Austronesia (Malayo-Polinesia)",
+      "regionSummary": "Pulau Madura (Bangkalan, Sampang, Pamekasan, Sumenep) serta kawasan Tapal Kuda di Jawa Timur.",
+      "script": "Latin & Aksara Jawa/Pegon (historis)",
+      "vitality": "Aman",
+      "registerNote": "Memiliki tiga tingkat tutur: Enja'-Iya (akrab), Engghi-Enten (sedang), dan Engghi-Bhunten (halus/hormat).",
+      "greetingTip": "Gunakan 'Mator sakalangkong' untuk terima kasih yang sopan kepada semua kalangan.",
+      "phrases": [
+        {
+          "id": "mad-1",
+          "phrase": "Mator sakalangkong",
+          "pronunciation": "ma-tor sa-ka-lang-kong",
+          "meaning": "Terima kasih banyak (halus)",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Mator sakalangkong atas bhântowanna.",
+          "exampleMeaning": "Terima kasih banyak atas bantuannya."
+        },
+        {
+          "id": "mad-2",
+          "phrase": "Kadhimin / Sapora",
+          "pronunciation": "sa-po-ra",
+          "meaning": "Mohon maaf / permisi",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Sapora, kaulâ badhi atanya jalan.",
+          "exampleMeaning": "Permisi, saya hendak bertanya jalan."
+        },
+        {
+          "id": "mad-3",
+          "phrase": "Bârâmma kabhârra?",
+          "pronunciation": "ba-ram-ma ka-bhar-ra",
+          "meaning": "Bagaimana kabarnya?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Bârâmma kabhârra samangkèn? Sae?",
+          "exampleMeaning": "Bagaimana kabarnya sekarang? Baik?"
+        },
+        {
+          "id": "mad-4",
+          "phrase": "Salamed dhateng",
+          "pronunciation": "sa-la-med dha-teng",
+          "meaning": "Selamat datang",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Salamed dhateng è Madhurâ.",
+          "exampleMeaning": "Selamat datang di Madura."
+        },
+        {
+          "id": "mad-5",
+          "phrase": "Barampa arghâna?",
+          "pronunciation": "ba-ram-pa ar-gha-na",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Bu, bhâthik panèka barampa arghâna?",
+          "exampleMeaning": "Bu, batik ini berapa harganya?"
+        },
+        {
+          "id": "mad-6",
+          "phrase": "Torè lengghi",
+          "pronunciation": "to-re leng-ghi",
+          "meaning": "Silakan duduk (halus)",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Torè lengghi ka dhâlem, Pak.",
+          "exampleMeaning": "Silakan duduk di dalam, Pak."
+        }
+      ]
+    },
+    {
+      "id": "melayu",
+      "name": "Bahasa Melayu Regional",
+      "iso": "msa",
+      "family": "Austronesia (Malayik)",
+      "regionSummary": "Riau, Kepulauan Riau, Jambi, Sumatera Selatan, Bangka Belitung, Bengkulu, Lampung, dan Kalimantan Barat.",
+      "script": "Latin & Arab-Melayu (Jawi)",
+      "vitality": "Aman (banyak dialek lokal)",
+      "registerNote": "Menjadi akar bahasa Indonesia dengan variasi dialek khas daerah seperti Melayu Riau, Palembang, Pontianak, dan Bangka.",
+      "greetingTip": "Perhatikan intonasi ramah dan akhiran vokal lokal (misalnya 'o' di Palembang atau 'e' di Riau).",
+      "phrases": [
+        {
+          "id": "msa-1",
+          "phrase": "Apa khabar?",
+          "pronunciation": "a-pa kha-bar",
+          "meaning": "Apa kabar?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Apa khabar tuan dan puan sekalian?",
+          "exampleMeaning": "Apa kabar bapak dan ibu sekalian?"
+        },
+        {
+          "id": "msa-2",
+          "phrase": "Jemput duduk",
+          "pronunciation": "jem-put du-duk",
+          "meaning": "Silakan duduk",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Singgahlah dulu, jemput duduk di beranda.",
+          "exampleMeaning": "Singgahlah dulu, silakan duduk di beranda."
+        },
+        {
+          "id": "msa-3",
+          "phrase": "Terima kasih banyak",
+          "pronunciation": "te-ri-ma ka-sih ba-nyak",
+          "meaning": "Terima kasih banyak",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Terima kasih banyak atas tunjuk ajarnya.",
+          "exampleMeaning": "Terima kasih banyak atas bimbingannya."
+        },
+        {
+          "id": "msa-4",
+          "phrase": "Minta izin lalu",
+          "pronunciation": "min-ta i-zin la-lu",
+          "meaning": "Permisi numpang lewat",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Maaf, minta izin lalu sekejap.",
+          "exampleMeaning": "Maaf, permisi numpang lewat sebentar."
+        },
+        {
+          "id": "msa-5",
+          "phrase": "Berapa harganya?",
+          "pronunciation": "be-ra-pa har-ga-nya",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Kak, kuih ini berapa harganya?",
+          "exampleMeaning": "Kak, kue ini berapa harganya?"
+        },
+        {
+          "id": "msa-6",
+          "phrase": "Elok benar",
+          "pronunciation": "e-lok be-nar",
+          "meaning": "Sangat bagus / indah sekali",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Elok benar pemandangan di tepi sungai ni.",
+          "exampleMeaning": "Indah sekali pemandangan di tepi sungai ini."
+        }
+      ]
+    },
+    {
+      "id": "banjar",
+      "name": "Bahasa Banjar",
+      "iso": "bjn",
+      "family": "Austronesia (Malayik)",
+      "regionSummary": "Kalimantan Selatan serta sebagian Kalimantan Tengah dan Kalimantan Timur.",
+      "script": "Latin & Arab-Melayu (historis)",
+      "vitality": "Aman",
+      "registerNote": "Umumnya dibagi menjadi dialek Banjar Kuala (pesisir/kota) dan Banjar Hulu (pedalaman).",
+      "greetingTip": "Gunakan sapaan 'Pian' (Anda, sopan) daripada 'Ikam' (kamu, akrab) kepada orang baru.",
+      "phrases": [
+        {
+          "id": "bjn-1",
+          "phrase": "Apa habar?",
+          "pronunciation": "a-pa ha-bar",
+          "meaning": "Apa kabar?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Apa habar pian wahini? Sehat haja kah?",
+          "exampleMeaning": "Apa kabar Anda sekarang? Sehat saja kan?"
+        },
+        {
+          "id": "bjn-2",
+          "phrase": "Tarima kasih banar",
+          "pronunciation": "ta-ri-ma ka-sih ba-nar",
+          "meaning": "Terima kasih banyak",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tarima kasih banar sudah manulungi ulun.",
+          "exampleMeaning": "Terima kasih banyak sudah menolong saya."
+        },
+        {
+          "id": "bjn-3",
+          "phrase": "Permisi, ulun handak batakun",
+          "pronunciation": "per-mi-si u-lun han-dak ba-ta-kun",
+          "meaning": "Permisi, saya mau bertanya",
+          "level": "Sopan",
+          "category": "Pertanyaan Umum",
+          "example": "Permisi, ulun handak batakun jalan ka pasar.",
+          "exampleMeaning": "Permisi, saya mau bertanya jalan ke pasar."
+        },
+        {
+          "id": "bjn-4",
+          "phrase": "Silakan duduk",
+          "pronunciation": "si-la-kan du-duk",
+          "meaning": "Silakan duduk",
+          "level": "Netral",
+          "category": "Percakapan Harian",
+          "example": "Masuk ka rumah, silakan duduk pian.",
+          "exampleMeaning": "Masuk ke rumah, silakan duduk Anda."
+        },
+        {
+          "id": "bjn-5",
+          "phrase": "Barapa haraganya?",
+          "pronunciation": "ba-ra-pa ha-ra-ga-nya",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Acil, wadai ini barapa haraganya?",
+          "exampleMeaning": "Bibi/Bu, kue ini berapa harganya?"
+        },
+        {
+          "id": "bjn-6",
+          "phrase": "Nyaman banar",
+          "pronunciation": "nya-man ba-nar",
+          "meaning": "Enak sekali / sangat nyaman",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Soto Banjar di sini nyaman banar.",
+          "exampleMeaning": "Soto Banjar di sini enak sekali."
+        }
+      ]
+    },
+    {
+      "id": "makassar",
+      "name": "Bahasa Makassar",
+      "iso": "mak",
+      "family": "Austronesia (Sulawesi Selatan)",
+      "regionSummary": "Kota Makassar, Gowa, Takalar, Jeneponto, Bantaeng, dan wilayah selatan Sulawesi Selatan.",
+      "script": "Aksara Lontara & Latin",
+      "vitality": "Aman",
+      "registerNote": "Penutur sering memadukan sopan santun lokal melalui sapaan 'Daeng' (kakak/penghormatan).",
+      "greetingTip": "Ucapkan 'Tabe' sambil sedikit membungkuk sopan saat permisi atau lewat di depan orang.",
+      "phrases": [
+        {
+          "id": "mak-1",
+          "phrase": "Tabe'",
+          "pronunciation": "ta-be",
+          "meaning": "Permisi / mohon izin (sangat sopan)",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tabe', Daeng. Inakke erok akkuta'nang.",
+          "exampleMeaning": "Permisi, Kak. Saya mau bertanya."
+        },
+        {
+          "id": "mak-2",
+          "phrase": "Tarima kasi'",
+          "pronunciation": "ta-ri-ma ka-si",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tarima kasi' jai ri bantuanna.",
+          "exampleMeaning": "Terima kasih banyak atas bantuannya."
+        },
+        {
+          "id": "mak-3",
+          "phrase": "Antekamma kabara'?",
+          "pronunciation": "an-te-kam-ma ka-ba-ra",
+          "meaning": "Bagaimana kabarnya?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Antekamma kabara'nu anne alloa?",
+          "exampleMeaning": "Bagaimana kabarmu hari ini?"
+        },
+        {
+          "id": "mak-4",
+          "phrase": "Silakang ammempo",
+          "pronunciation": "si-la-kang am-mem-po",
+          "meaning": "Silakan duduk",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Antamaki', silakang ammempo ri langgaya.",
+          "exampleMeaning": "Silakan masuk, silakan duduk di beranda."
+        },
+        {
+          "id": "mak-5",
+          "phrase": "Siyapa ballina?",
+          "pronunciation": "si-ya-pa bal-li-na",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Daeng, siyapa ballina anne kanrea?",
+          "exampleMeaning": "Kak, berapa harga makanan ini?"
+        },
+        {
+          "id": "mak-6",
+          "phrase": "Baji'-baji' jaki?",
+          "pronunciation": "ba-ji ba-ji ja-ki",
+          "meaning": "Sehat-sehat saja kan?",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Alhamdulillah, baji'-baji' jaki ri bola.",
+          "exampleMeaning": "Alhamdulillah, baik-baik saja di rumah."
+        }
+      ]
+    },
+    {
+      "id": "bugis",
+      "name": "Bahasa Bugis",
+      "iso": "bug",
+      "family": "Austronesia (Sulawesi Selatan)",
+      "regionSummary": "Bone, Wajo, Soppeng, Parepare, Pinrang, Sidrap, serta perantau di seluruh Nusantara.",
+      "script": "Aksara Lontara & Latin",
+      "vitality": "Aman",
+      "registerNote": "Menjunjung etika 'sipakatau' (saling memanusiakan); kata 'tabe' juga menjadi penanda sopan utama.",
+      "greetingTip": "Gunakan akhiran '-ki' pada kata kerja sebagai bentuk penghormatan kepada lawan bicara.",
+      "phrases": [
+        {
+          "id": "bug-1",
+          "phrase": "Aga kareba?",
+          "pronunciation": "a-ga ka-re-ba",
+          "meaning": "Apa kabar?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Aga kareba, Daeng? Madeceng mui?",
+          "exampleMeaning": "Apa kabar, Kak? Baik-baik saja?"
+        },
+        {
+          "id": "bug-2",
+          "phrase": "Kurru sumange'",
+          "pronunciation": "kur-ru su-ma-nge",
+          "meaning": "Ungkapan syukur / terima kasih & doa keselamatan",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Kurru sumange' ri pabbere mappakacinnong.",
+          "exampleMeaning": "Terima kasih / syukur atas pemberian yang tulus."
+        },
+        {
+          "id": "bug-3",
+          "phrase": "Tabe'",
+          "pronunciation": "ta-be",
+          "meaning": "Permisi / maaf",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tabe', melo'ka makkutana laleng.",
+          "exampleMeaning": "Permisi, saya ingin bertanya jalan."
+        },
+        {
+          "id": "bug-4",
+          "phrase": "Iye, madeceng",
+          "pronunciation": "i-ye ma-de-ceng",
+          "meaning": "Ya, baik-baik saja",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Iye, madeceng mui idi' maneng.",
+          "exampleMeaning": "Ya, kami semua dalam keadaan baik."
+        },
+        {
+          "id": "bug-5",
+          "phrase": "Siaga ellinna?",
+          "pronunciation": "si-a-ga el-lin-na",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Tabe', lipa' sabbe e siaga ellinna?",
+          "exampleMeaning": "Permisi, sarung sutra ini berapa harganya?"
+        },
+        {
+          "id": "bug-6",
+          "phrase": "Tudangki'",
+          "pronunciation": "tu-dang-ki",
+          "meaning": "Silakan duduk (hormat)",
+          "level": "Sopan",
+          "category": "Percakapan Harian",
+          "example": "Uttamaki', tudangki' ri yolona bolana.",
+          "exampleMeaning": "Silakan masuk, silakan duduk di depan rumah."
+        }
+      ]
+    },
+    {
+      "id": "sasak",
+      "name": "Bahasa Sasak",
+      "iso": "sas",
+      "family": "Austronesia (Bali-Sasak-Sumbawa)",
+      "regionSummary": "Pulau Lombok, Provinsi Nusa Tenggara Barat.",
+      "script": "Aksara Sasak (Jejawan) & Latin",
+      "vitality": "Aman",
+      "registerNote": "Memiliki bentuk bahasa Alus (halus/sopan) dan Jamaq (sehari-hari/akrab).",
+      "greetingTip": "Gunakan 'Tampi asih' saat mengucapkan terima kasih dengan nada hangat.",
+      "phrases": [
+        {
+          "id": "sas-1",
+          "phrase": "Tampi asih",
+          "pronunciation": "tam-pi a-sih",
+          "meaning": "Terima kasih",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tampi asih lalok atas bantuande.",
+          "exampleMeaning": "Terima kasih banyak atas bantuan Anda."
+        },
+        {
+          "id": "sas-2",
+          "phrase": "Berembe kabar?",
+          "pronunciation": "be-rem-be ka-bar",
+          "meaning": "Bagaimana kabarnya?",
+          "level": "Netral",
+          "category": "Sapaan",
+          "example": "Berembe kabar side jelo niki?",
+          "exampleMeaning": "Bagaimana kabar Anda hari ini?"
+        },
+        {
+          "id": "sas-3",
+          "phrase": "Tiang ngelungsur ampure",
+          "pronunciation": "ti-ang nge-lung-sur am-pu-re",
+          "meaning": "Saya mohon maaf / permisi (halus)",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Tiang ngelungsur ampure, tiang melet beketuan.",
+          "exampleMeaning": "Mohon maaf/permisi, saya ingin bertanya."
+        },
+        {
+          "id": "sas-4",
+          "phrase": "Silak metok",
+          "pronunciation": "si-lak me-tok",
+          "meaning": "Silakan duduk",
+          "level": "Netral",
+          "category": "Percakapan Harian",
+          "example": "Silak metok juluq, semeton.",
+          "exampleMeaning": "Silakan duduk dulu, saudara."
+        },
+        {
+          "id": "sas-5",
+          "phrase": "Pire ajine?",
+          "pronunciation": "pi-re a-ji-ne",
+          "meaning": "Berapa harganya?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Inaq, songket niki pire ajine?",
+          "exampleMeaning": "Bu, tenun songket ini berapa harganya?"
+        },
+        {
+          "id": "sas-6",
+          "phrase": "Salamat dateng",
+          "pronunciation": "sa-la-mat da-teng",
+          "meaning": "Selamat datang",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Salamat dateng lek gumi Sasak.",
+          "exampleMeaning": "Selamat datang di tanah Lombok (Sasak)."
+        }
+      ]
+    },
+    {
+      "id": "melayu-ambon",
+      "name": "Bahasa Melayu Ambon",
+      "iso": "abs",
+      "family": "Kreol Melayu (Indonesia Timur)",
+      "regionSummary": "Kota Ambon, Maluku Tengah, dan wilayah kepulauan Maluku.",
+      "script": "Latin",
+      "vitality": "Aman (bahasa perhubungan regional)",
+      "registerNote": "Berciri akrab dan ramah; menggunakan kata 'beta' (saya), 'ose' (kamu akrab), atau 'bapa/mama/kaka' untuk menyapa dengan sopan.",
+      "greetingTip": "Gunakan 'Katong' (kita) untuk suasana kebersamaan dan 'Bapa/Mama/Kaka' untuk sapaan sopan.",
+      "phrases": [
+        {
+          "id": "abs-1",
+          "phrase": "Apa kabar, Kaka?",
+          "pronunciation": "a-pa ka-bar ka-ka",
+          "meaning": "Apa kabar, Kak?",
+          "level": "Sopan",
+          "category": "Sapaan",
+          "example": "Apa kabar, Kaka? Baik-baik saja to?",
+          "exampleMeaning": "Apa kabar, Kak? Baik-baik saja kan?"
+        },
+        {
+          "id": "abs-2",
+          "phrase": "Dangke banyak",
+          "pronunciation": "dang-ke ba-nyak",
+          "meaning": "Terima kasih banyak",
+          "level": "Netral",
+          "category": "Terima Kasih & Maaf",
+          "example": "Dangke banyak par Bapa deng Mama pung bantu.",
+          "exampleMeaning": "Terima kasih banyak atas bantuan Bapak dan Ibu."
+        },
+        {
+          "id": "abs-3",
+          "phrase": "Minta maaf / Permisi",
+          "pronunciation": "min-ta ma-af",
+          "meaning": "Mohon maaf / permisi",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Permisi Kaka, beta mau tanya jalan ka pantai.",
+          "exampleMeaning": "Permisi Kak, saya mau bertanya jalan ke pantai."
+        },
+        {
+          "id": "abs-4",
+          "phrase": "Mari dudu dolo",
+          "pronunciation": "ma-ri du-du do-lo",
+          "meaning": "Mari duduk dulu",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Singgah dolo, mari dudu minum kopi.",
+          "exampleMeaning": "Singgah dulu, mari duduk minum kopi."
+        },
+        {
+          "id": "abs-5",
+          "phrase": "Barapa ini pung harga?",
+          "pronunciation": "ba-ra-pa i-ni pung har-ga",
+          "meaning": "Berapa harga ini?",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Mama, ikan asar ini barapa pung harga?",
+          "exampleMeaning": "Bu, ikan asap ini berapa harganya?"
+        },
+        {
+          "id": "abs-6",
+          "phrase": "Sio, manis lawang",
+          "pronunciation": "si-o ma-nis la-wang",
+          "meaning": "Aduh, bagus/manis sekali",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Sio, pemandangan teluk ini manis lawang.",
+          "exampleMeaning": "Aduh, pemandangan teluk ini indah sekali."
+        }
+      ]
+    },
+    {
+      "id": "melayu-papua",
+      "name": "Bahasa Melayu Papua",
+      "iso": "pmy",
+      "family": "Kreol Melayu (Papua)",
+      "regionSummary": "Digunakan luas sebagai bahasa perhubungan lintas suku di Tanah Papua (selain ratusan bahasa daerah setempat).",
+      "script": "Latin",
+      "vitality": "Aman (lingua franca regional)",
+      "registerNote": "Menjadi jembatan komunikasi antardaerah di Papua dengan kosakata hangat seperti 'sa' (saya), 'ko' (kamu), 'kitong' (kita), dan 'trima kasih'.",
+      "greetingTip": "Sapa dengan hormat menggunakan 'Pace/Mace' atau 'Bapa/Mama/Kaka' sesuai usia lawan bicara.",
+      "phrases": [
+        {
+          "id": "pmy-1",
+          "phrase": "Sa tra papa / Sa sehat",
+          "pronunciation": "sa tra pa-pa",
+          "meaning": "Saya tidak apa-apa / saya sehat",
+          "level": "Akrab",
+          "category": "Sapaan",
+          "example": "Kaka apa kabar? Sa sehat-sehat saja.",
+          "exampleMeaning": "Kak apa kabar? Saya sehat-sehat saja."
+        },
+        {
+          "id": "pmy-2",
+          "phrase": "Trima kasih banyak",
+          "pronunciation": "tri-ma ka-sih ba-nyak",
+          "meaning": "Terima kasih banyak",
+          "level": "Sopan",
+          "category": "Terima Kasih & Maaf",
+          "example": "Trima kasih banyak, Kaka su bantu sa.",
+          "exampleMeaning": "Terima kasih banyak, Kak sudah membantu saya."
+        },
+        {
+          "id": "pmy-3",
+          "phrase": "Sa mo tanya dulu",
+          "pronunciation": "sa mo ta-nya du-lu",
+          "meaning": "Saya mau bertanya sebentar",
+          "level": "Netral",
+          "category": "Pertanyaan Umum",
+          "example": "Permisi Bapa, sa mo tanya arah ke pelabuhan.",
+          "exampleMeaning": "Permisi Pak, saya mau bertanya arah ke pelabuhan."
+        },
+        {
+          "id": "pmy-4",
+          "phrase": "Mari dudu, Kaka",
+          "pronunciation": "ma-ri du-du ka-ka",
+          "meaning": "Mari duduk, Kak",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Masuk sudah, mari dudu istirahat dulu.",
+          "exampleMeaning": "Masuk saja, mari duduk istirahat dulu."
+        },
+        {
+          "id": "pmy-5",
+          "phrase": "Ini berapa, Mama?",
+          "pronunciation": "i-ni be-ra-pa ma-ma",
+          "meaning": "Berapa harga ini, Bu?",
+          "level": "Sopan",
+          "category": "Pertanyaan Umum",
+          "example": "Mama, noken yang ini berapa harganya?",
+          "exampleMeaning": "Bu, noken yang ini berapa harganya?"
+        },
+        {
+          "id": "pmy-6",
+          "phrase": "Kitong pulang dulu",
+          "pronunciation": "ki-tong pu-lang du-lu",
+          "meaning": "Kami/kita pulang dulu",
+          "level": "Akrab",
+          "category": "Percakapan Harian",
+          "example": "Hari su sore, kitong pulang dulu ya.",
+          "exampleMeaning": "Hari sudah sore, kami pulang dulu ya."
+        }
+      ]
+    }
+  ],
+  "provinceLanguageMap": {
+    "11": ["aceh", "melayu"],
+    "12": ["batak-toba", "melayu"],
+    "13": ["minangkabau", "melayu"],
+    "14": ["melayu", "minangkabau"],
+    "15": ["melayu", "minangkabau"],
+    "16": ["melayu"],
+    "17": ["melayu", "minangkabau"],
+    "18": ["melayu", "jawa"],
+    "19": ["melayu"],
+    "21": ["melayu"],
+    "31": ["betawi", "sunda", "jawa"],
+    "32": ["sunda", "betawi", "jawa"],
+    "33": ["jawa", "sunda"],
+    "34": ["jawa"],
+    "35": ["jawa", "madura"],
+    "36": ["sunda", "betawi", "jawa"],
+    "51": ["bali"],
+    "52": ["sasak"],
+    "53": ["sasak", "melayu-ambon"],
+    "61": ["melayu"],
+    "62": ["banjar", "melayu"],
+    "63": ["banjar"],
+    "64": ["banjar", "bugis"],
+    "65": ["banjar", "melayu"],
+    "71": ["melayu-ambon"],
+    "72": ["bugis", "makassar"],
+    "73": ["makassar", "bugis"],
+    "74": ["bugis", "makassar"],
+    "75": ["bugis", "melayu-ambon"],
+    "76": ["bugis", "makassar"],
+    "81": ["melayu-ambon"],
+    "82": ["melayu-ambon"],
+    "91": ["melayu-papua"],
+    "92": ["melayu-papua"],
+    "93": ["melayu-papua"],
+    "94": ["melayu-papua"],
+    "95": ["melayu-papua"],
+    "96": ["melayu-papua"]
+  },
+  "regencyPriorityRules": [
+    { "keywords": ["BANGKALAN", "SAMPANG", "PAMEKASAN", "SUMENEP"], "languageId": "madura", "note": "Kabupaten di Pulau Madura menggunakan Bahasa Madura sebagai bahasa sehari-hari utama." },
+    { "keywords": ["BONE", "WAJO", "SOPPENG", "PAREPARE", "PINRANG", "SIDENRENG", "BARRU", "SINJAI"], "languageId": "bugis", "note": "Wilayah budaya Bugis dengan tradisi aksara Lontara." },
+    { "keywords": ["MAKASSAR", "GOWA", "TAKALAR", "JENEPONTO", "BANTAENG", "BULUKUMBA"], "languageId": "makassar", "note": "Wilayah penutur utama Bahasa Makassar (Mangkasara)." },
+    { "keywords": ["CIREBON", "INDRAMAYU", "TEGAL", "BREBES", "BANYUMAS"], "languageId": "jawa", "note": "Wilayah perbatasan dengan dialek Jawa/Cirebon yang kental." },
+    { "keywords": ["BEKASI", "DEPOK", "TANGERANG"], "languageId": "betawi", "note": "Kawasan penyangga Jakarta dengan penutur Betawi yang berdampingan dengan Sunda/Jawa." }
+  ]
+}

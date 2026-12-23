@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "source": "Cadangan Lokal (Offline Fallback)",
+    "note": "Daftar sampel 15 provinsi beserta kabupaten/kota, kecamatan, dan kelurahan untuk demo ketika API wilayah eksternal sedang lambat atau tidak dapat diakses."
+  },
+  "provinces": [
+    { "id": "11", "name": "ACEH" },
+    { "id": "12", "name": "SUMATERA UTARA" },
+    { "id": "13", "name": "SUMATERA BARAT" },
+    { "id": "14", "name": "RIAU" },
+    { "id": "31", "name": "DKI JAKARTA" },
+    { "id": "32", "name": "JAWA BARAT" },
+    { "id": "33", "name": "JAWA TENGAH" },
+    { "id": "34", "name": "DI YOGYAKARTA" },
+    { "id": "35", "name": "JAWA TIMUR" },
+    { "id": "51", "name": "BALI" },
+    { "id": "52", "name": "NUSA TENGGARA BARAT" },
+    { "id": "63", "name": "KALIMANTAN SELATAN" },
+    { "id": "73", "name": "SULAWESI SELATAN" },
+    { "id": "81", "name": "MALUKU" },
+    { "id": "91", "name": "PAPUA" }
+  ],
+  "regencies": {
+    "11": [
+      { "id": "1171", "name": "KOTA BANDA ACEH" },
+      { "id": "1173", "name": "KOTA LHOKSEUMAWE" }
+    ],
+    "12": [
+      { "id": "1271", "name": "KOTA MEDAN" },
+      { "id": "1212", "name": "KABUPATEN TOBA" }
+    ],
+    "13": [
+      { "id": "1371", "name": "KOTA PADANG" },
+      { "id": "1375", "name": "KOTA BUKITTINGGI" }
+    ],
+    "14": [
+      { "id": "1471", "name": "KOTA PEKANBARU" },
+      { "id": "1408", "name": "KABUPATEN SIAK" }
+    ],
+    "31": [
+      { "id": "3171", "name": "KOTA ADM. JAKARTA SELATAN" },
+      { "id": "3173", "name": "KOTA ADM. JAKARTA PUSAT" }
+    ],
+    "32": [
+      { "id": "3273", "name": "KOTA BANDUNG" },
+      { "id": "3271", "name": "KOTA BOGOR" },
+      { "id": "3274", "name": "KOTA CIREBON" }
+    ],
+    "33": [
+      { "id": "3372", "name": "KOTA SURAKARTA" },
+      { "id": "3374", "name": "KOTA SEMARANG" }
+    ],
+    "34": [
+      { "id": "3471", "name": "KOTA YOGYAKARTA" },
+      { "id": "3404", "name": "KABUPATEN SLEMAN" }
+    ],
+    "35": [
+      { "id": "3578", "name": "KOTA SURABAYA" },
+      { "id": "3529", "name": "KABUPATEN SUMENEP" },
+      { "id": "3573", "name": "KOTA MALANG" }
+    ],
+    "51": [
+      { "id": "5171", "name": "KOTA DENPASAR" },
+      { "id": "5104", "name": "KABUPATEN GIANYAR" }
+    ],
+    "52": [
+      { "id": "5271", "name": "KOTA MATARAM" },
+      { "id": "5202", "name": "KABUPATEN LOMBOK TENGAH" }
+    ],
+    "63": [
+      { "id": "6371", "name": "KOTA BANJARMASIN" },
+      { "id": "6372", "name": "KOTA BANJARBARU" }
+    ],
+    "73": [
+      { "id": "7371", "name": "KOTA MAKASSAR" },
+      { "id": "7308", "name": "KABUPATEN BONE" }
+    ],
+    "81": [
+      { "id": "8171", "name": "KOTA AMBON" }
+    ],
+    "91": [
+      { "id": "9171", "name": "KOTA JAYAPURA" }
+    ]
+  },
+  "districts": {
+    "3273": [
+      { "id": "327301", "name": "BANDUNG KULON" },
+      { "id": "327309", "name": "COBLONG" }
+    ],
+    "3471": [
+      { "id": "347101", "name": "MANTRIJERON" },
+      { "id": "347104", "name": "DANUREJAN" }
+    ],
+    "5171": [
+      { "id": "517101", "name": "DENPASAR SELATAN" },
+      { "id": "517102", "name": "DENPASAR TIMUR" }
+    ],
+    "7371": [
+      { "id": "737101", "name": "MARISO" },
+      { "id": "737105", "name": "UJUNG PANDANG" }
+    ],
+    "1371": [
+      { "id": "137101", "name": "BUNGUS TELUK KABUNG" },
+      { "id": "137106", "name": "PADANG BARAT" }
+    ],
+    "3171": [
+      { "id": "317101", "name": "JAGAKARSA" },
+      { "id": "317107", "name": "KEBAYORAN BARU" }
+    ]
+  },
+  "villages": {
+    "327309": [
+      { "id": "3273091001", "name": "DAGO" },
+      { "id": "3273091002", "name": "LEBAK GEDE" }
+    ],
+    "347101": [
+      { "id": "3471011001", "name": "GEDONGKIWO" },
+      { "id": "3471011002", "name": "SURYODININGRATAN" }
+    ],
+    "517101": [
+      { "id": "5171011001", "name": "SANUR" },
+      { "id": "5171011002", "name": "SERANGAN" }
+    ],
+    "737105": [
+      { "id": "7371051001", "name": "LOSARI" },
+      { "id": "7371051002", "name": "MALOKU" }
+    ],
+    "137106": [
+      { "id": "1371061001", "name": "FLAMBOYAN BARU" },
+      { "id": "1371061002", "name": "RIMBO KALUANG" }
+    ],
+    "317107": [
+      { "id": "3171071001", "name": "SELONG" },
+      { "id": "3171071002", "name": "SENAYAN" }
+    ]
+  }
+}
